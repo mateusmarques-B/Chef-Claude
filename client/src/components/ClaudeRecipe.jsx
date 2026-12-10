@@ -41,7 +41,7 @@ export default function ClaudeRecipe({ recipe }) {
     (recipe.ingredients ?? [])
       .map(
         (ing) =>
-          `- ${ing.item}: ${[ing.quantity, ing.unit].filter(Boolean).join(" ")}`
+          `- ${ing.item}: ${[ing.quantity, ing.unit].filter(Boolean).join(" ")}`,
       )
       .join("\n"),
     "### Modo de preparo",
@@ -110,6 +110,9 @@ export default function ClaudeRecipe({ recipe }) {
       >
         {exporting ? "Gerando PDF..." : "Exportar para PDF"}
       </button>
+      <p className="text-[#6b7280] text-xs leading-5">
+        Pode levar até 1 minuto na primeira vez
+      </p>
     </section>
   );
 }
