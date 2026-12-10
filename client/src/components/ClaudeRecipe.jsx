@@ -41,7 +41,7 @@ export default function ClaudeRecipe({ recipe }) {
     (recipe.ingredients ?? [])
       .map(
         (ing) =>
-          `- ${ing.item}: ${[ing.quantity, ing.unit].filter(Boolean).join(" ")}`,
+          `- ${ing.item}: ${[ing.quantity, ing.unit].filter(Boolean).join(" ")}`
       )
       .join("\n"),
     "### Modo de preparo",
